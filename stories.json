@@ -1,0 +1,208 @@
+{
+ "columns": [
+  {
+   "section": "WORLD",
+   "stories": [
+    {
+     "body": "NATO deployed radar planes after three Russian missiles crashed in Poland on 20 Nov.",
+     "headline": "NATO Sends AWACS to Watch Polish Skies",
+     "kicker": "NATO  •  POLAND",
+     "source": "Daily Summary of World, 26 Nov 2026"
+    },
+    {
+     "body": "113 drones and missiles hit Kharkiv and Kyiv; Ukraine damaged five jets at Savasleyka.",
+     "headline": "Russian Strikes Kill Three; Kyiv Hits Airbase",
+     "kicker": "UKRAINE  •  WAR",
+     "source": "Daily Summary of World, 26 Nov 2026"
+    },
+    {
+     "body": "Israel Katz warned of another mass evacuation if Hamas does not disarm; overnight strikes killed eight.",
+     "headline": "Israel Threatens to Displace a Million in Gaza",
+     "kicker": "GAZA",
+     "source": "Daily Summary of World, 26 Nov 2026"
+    },
+    {
+     "body": "Emir Tamim and el-Sisi met to push the ceasefire, aid deliveries and rebuilding.",
+     "headline": "Qatar and Egypt Press Gaza Ceasefire in Cairo",
+     "kicker": "GAZA  •  DIPLOMACY",
+     "source": "Daily Summary of World, 26 Nov 2026"
+    },
+    {
+     "body": "The military government delayed December's vote by two years, a year after ousting President Embalo.",
+     "headline": "Junta Puts Off Elections Until 2028",
+     "kicker": "GUINEA-BISSAU",
+     "source": "Daily Summary of World, 26 Nov 2026"
+    },
+    {
+     "body": "Crowds rallied in Irbil after Iraq's top court backed Baghdad's takeover of Kurdish oil and crossings.",
+     "headline": "Kurdish Protests as Baghdad Seizes Oil and Borders",
+     "kicker": "IRAQ",
+     "source": "Daily Summary of World, 26 Nov 2026"
+    }
+   ]
+  },
+  {
+   "section": "MARKETS",
+   "stories": [
+    {
+     "body": "Nikkei +0.86% to 57,499; KOSPI +0.29% to 4,711; Taiwan +2.5%. Europe's STOXX 600 rose 1.8%.",
+     "headline": "Asia Rallies as Tariff Fears Ease",
+     "kicker": "ASIA  •  STOCKS",
+     "source": "Eurasia Business News; Ainance, 26 Nov 2026"
+    },
+    {
+     "body": "The bank raised its base rate a quarter point, paring the KOSPI rebound after Wednesday's plunge.",
+     "headline": "Bank of Korea Lifts Rate to 3.25%",
+     "kicker": "SOUTH KOREA",
+     "source": "Eurasia Business News, 26 Nov 2026"
+    },
+    {
+     "body": "Wednesday's close: Dow +0.33% to 50,183; S&P 500 -0.25%; Nasdaq -0.62% as Nvidia slid 3.9%.",
+     "headline": "U.S. Markets Shut for Thanksgiving",
+     "kicker": "WALL STREET",
+     "source": "Market Brief; Eurasia Business News, 26 Nov 2026"
+    },
+    {
+     "body": "Bullion recovered from Wednesday's lows; COMEX futures closed at $3,593, up 1.63%. Silver held near $41.50.",
+     "headline": "Gold Steadies Near $3,570 an Ounce",
+     "kicker": "GOLD",
+     "source": "Market Brief; Kitco via Eurasia Business News, 26 Nov 2026"
+    },
+    {
+     "body": "Bitcoin reclaimed $61,000 in thin holiday trading after sliding toward $57,000 on Wednesday.",
+     "headline": "Bitcoin Back Above $61,000",
+     "kicker": "CRYPTO",
+     "source": "Eurasia Business News, 26 Nov 2026"
+    },
+    {
+     "body": "Crude climbed about 2% after the mine strikes, ahead of next week's OPEC+ meeting.",
+     "headline": "Brent Near $96 on Hormuz Supply Fears",
+     "kicker": "OIL",
+     "source": "Ainance, 26 Nov 2026"
+    }
+   ]
+  },
+  {
+   "section": "TECH",
+   "stories": [
+    {
+     "body": "Its biggest deal yet, betting on one platform for cloud and endpoint defence.",
+     "headline": "CrowdStrike to Buy Zscaler for $43.9 Billion",
+     "kicker": "CYBERSECURITY",
+     "source": "The CODEW, 26 Nov 2026"
+    },
+    {
+     "body": "The open-source tool uses eBPF to guard unpatched Linux systems until fixes land.",
+     "headline": "OpenAI and Cisco Launch Shirudo Shield",
+     "kicker": "OPEN SOURCE",
+     "source": "The CODEW, 26 Nov 2026"
+    },
+    {
+     "body": "The unit shut filing systems after unauthorised access, disrupting laundering reports.",
+     "headline": "FinCEN Takes Systems Offline After Breach",
+     "kicker": "U.S. TREASURY",
+     "source": "The CODEW, 26 Nov 2026"
+    },
+    {
+     "body": "Regulators approved SpaceX's plan for AI data centres in orbit; Musk may sell compute, not models.",
+     "headline": "U.S. Clears SpaceX Orbital AI Data Centres",
+     "kicker": "SPACE",
+     "source": "Toldrop Daily Special Report, 26 Nov 2026"
+    },
+    {
+     "body": "The health companion reached Android, answering medical questions with sourced context.",
+     "headline": "OpenAI Brings ChatGPT Health to Android",
+     "kicker": "AI  •  HEALTH",
+     "source": "Gadgets 360, 26 Nov 2026"
+    },
+    {
+     "body": "Anthropic released its Duet assistant in India as Gemini Live added Guided Vision camera help.",
+     "headline": "Claude Duet Launches in India",
+     "kicker": "AI  •  ASIA",
+     "source": "Gadgets 360, 26 Nov 2026"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "stories": [
+    {
+     "body": "A coastal storm cancelled hundreds of East Coast flights; New York faced gusts to 65 mph.",
+     "headline": "Nor'easter Grounds 300+ Thanksgiving Flights",
+     "kicker": "THANKSGIVING  •  STORM",
+     "source": "40/8; Biography Points, 26 Nov 2026"
+    },
+    {
+     "body": "Bears 39-35, Eagles 39-38, Bills 13-10 - the first NFL day ever with three final-minute winners.",
+     "headline": "Three Games, Three Final-Minute Wins",
+     "kicker": "NFL  •  THANKSGIVING",
+     "source": "Reuters; Field Level Media, 26-27 Nov 2026"
+    },
+    {
+     "body": "The centennial parade was postponed for weather, a first; NBC airs a 2025 repeat Thursday.",
+     "headline": "Macy's 100th Parade Moves to Saturday",
+     "kicker": "PARADE",
+     "source": "LATF USA; Biography Points, 25-26 Nov 2026"
+    },
+    {
+     "body": "The FAA halted Miami airport traffic after a FedEx cargo jet slid off the runway.",
+     "headline": "FedEx Jet Overruns Runway; Miami Grounded",
+     "kicker": "FLORIDA",
+     "source": "WebIndia123, 26 Nov 2026"
+    },
+    {
+     "body": "The court voted 5-4 to end the Luma Energy deal, giving officials a year to find a successor.",
+     "headline": "Top Court Cancels Luma Power Contract",
+     "kicker": "PUERTO RICO",
+     "source": "Daily Summary of World, 26 Nov 2026"
+    },
+    {
+     "body": "Chris Van Hollen said Trump's tariffs and the Iran war pushed up holiday grocery prices.",
+     "headline": "Senator Blames Tariffs for Costly Thanksgiving",
+     "kicker": "WASHINGTON",
+     "source": "WebIndia123, 26 Nov 2026"
+    }
+   ]
+  }
+ ],
+ "date": "THURSDAY, 26 NOVEMBER 2026",
+ "edition": "WORLD EDITION",
+ "lead": {
+  "body": "Iran's Revolutionary Guards said two tankers hit sea mines near Oman's Khasab port and caught fire. Brent crude jumped past $96 as shipping through the world's key oil chokepoint came under threat.",
+  "caption": "The strait carries about a fifth of the world's oil.",
+  "headline": "Mines Strike Two Tankers in the Strait of Hormuz",
+  "kicker": "STRAIT OF HORMUZ  •  OIL",
+  "source": "Reuters via Tasnim; Daily Summary of World, 26 Nov 2026"
+ },
+ "masthead": "THE WORLD TODAY",
+ "medium": [
+  {
+   "body": "Saudi Arabia halted part of the Jazan refinery after a hostile projectile struck it, killing a Nepalese worker. Britain sanctioned the Houthis as attacks on Saudi ports spread.",
+   "headline": "Houthi Strike Hits Jazan Refinery; One Killed",
+   "kicker": "SAUDI ARABIA  •  ENERGY",
+   "source": "Daily Summary of World; Reuters, 26 Nov 2026"
+  },
+  {
+   "body": "Eurozone leaders picked Spain's ex-central bank chief Pablo Hernandez de Cos as the next ECB president. PM Sanchez called snap elections for Sunday after his housing bill failed.",
+   "headline": "De Cos to Lead ECB as Spain Calls Snap Vote",
+   "kicker": "EUROPE  •  ECB",
+   "source": "Daily Summary of World, 26 Nov 2026"
+  }
+ ],
+ "no": "NO. 330",
+ "ticker": [
+  "Cairo tanker fire toll rises to 31",
+  "Bangkok oil depot blast injures seven",
+  "Tanker sinks off Ibiza; one crew dead",
+  "Myanmar rejects parts of ICJ genocide ruling",
+  "Kenya court halts US-backed Ebola quarantine facility",
+  "Iraq jails eight French Islamic State members for life",
+  "EU leaders split over 45bn euro Ukraine loan and budget",
+  "Brazil and China denounce new US tariffs on 14 partners",
+  "Depardieu ordered to stand trial over 2018 rape claim",
+  "Kim Jong Un calls for wider deployment of tactical nukes",
+  "Ebola cases in DR Congo pass 12,000",
+  "Indonesia gold-mine flood kills 13; 13 still missing"
+ ],
+ "vol": "VOL. I"
+}
